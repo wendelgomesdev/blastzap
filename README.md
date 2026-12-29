@@ -12,7 +12,7 @@ O BlastZap é um aplicativo para organizar contatos, campanhas e disparos pelo W
 
 ## Principais Recursos
 
-- Interface desktop em terminal interativo.
+- Interface web acessível diretamente pelo navegador.
 - Cadastro e gerenciamento de múltiplas contas de WhatsApp.
 - Organização de listas de contatos com busca, edição, remoção e importação.
 - Importação de contatos por arquivos, incluindo planilhas de Excel e CSV.
@@ -20,7 +20,7 @@ O BlastZap é um aplicativo para organizar contatos, campanhas e disparos pelo W
 - Criação de campanhas com listas de contatos, conta de WhatsApp, mensagens, imagens e audios.
 - Envio de mensagens em massa com acompanhamento em tempo real.
 - Mensagens aleatórias por campanha.
-- Mensagens quebradas em blocos.
+- Permite enviar mensagens divididas em vários blocos ou parágrafos, em envios separados, para o mesmo cliente, em vez de enviar todo o conteúdo em uma única mensagem.
 - Envio de imagens com legenda.
 - Envio de áudio usando gravação simulada pelo WhatsApp Web.
 - Programação de mensagens para datas específicas.
@@ -67,7 +67,7 @@ O uso excessivo, repetitivo ou sem autorização dos destinatários pode gerar b
 
 ## Suporte
 
-Em caso de dúvidas, erros ou necessidade de configuração, entre em contato com o responsável pelo email suporte@blastzap.com.
+Em caso de dúvidas, erros ou necessidade de configuração, , entre em contato pelo e-mail de suporte [![](suporte@blastzap.com).
 
 Ao relatar um problema, informe:
 

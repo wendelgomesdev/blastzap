@@ -67,7 +67,7 @@ O uso excessivo, repetitivo ou sem autorização dos destinatários pode gerar b
 
 ## Suporte
 
-Em caso de dúvidas, erros ou necessidade de configuração, , entre em contato pelo e-mail de suporte [![Email](suporte@blastzap.com).
+Em caso de dúvidas, erros ou necessidade de configuração, , entre em contato pelo e-mail de suporte suporte@blastzap.com.
 
 Ao relatar um problema, informe:
 

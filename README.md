@@ -100,8 +100,6 @@ O BlastZap não é afiliado, associado ou endossado pelo WhatsApp ou Meta. Whats
 <!-- blastzap-latest-changes:start -->
 ## Novidades da versao 3.0.0
 
-### Novidades
-
 #### ✨ Novidades
 - Nova interface: design moderno, acessível diretamente pelo navegador.
 - Modo escuro: mais conforto visual durante o uso.

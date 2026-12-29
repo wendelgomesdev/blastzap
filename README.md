@@ -2,8 +2,8 @@
 
 
 <!-- blastzap-latest-download:start -->
-[![Baixar ultima versao](https://img.shields.io/github/v/release/wendelgomesdev/blastzap?label=LATEST&style=flat-square&color=20c000)](https://github.com/wendelgomesdev/blastzap/releases/download/3.0.0/BlastZap-3.0.0-Instalador.exe)
-- **Versao atual:** 3.0.0
+[![Baixar ultima versao](https://img.shields.io/github/v/release/wendelgomesdev/blastzap?label=LATEST&style=flat-square&color=20c000)](https://github.com/wendelgomesdev/blastzap/releases/download/3.0.1/BlastZap-3.0.1-Instalador.exe)
+- **Versao atual:** 3.0.1
 <!-- blastzap-latest-download:end -->
 - **Plataforma:** Windows
 - **Tipo:** automação desktop para WhatsApp Web
@@ -98,15 +98,10 @@ Ao relatar um problema, informe:
 O BlastZap não é afiliado, associado ou endossado pelo WhatsApp ou Meta. WhatsApp e WhatsApp Web sao marcas de seus respectivos proprietarios.
 
 <!-- blastzap-latest-changes:start -->
-## Novidades da versao 3.0.0
+## Novidades da versao 3.0.1
 
-### BlastZap 3.0.0 para Windows
+### Novidades
 
-- Nova interface com tema escuro e atalhos de navegação.
-- Campanhas com metas, modelos e regras para organizar as respostas.
-- Editor de mensagens compartilhado entre campanhas, Disparos Express e agenda, com gravação e prévia de áudio.
-- Listas com pastas, filtros e revisão dos contatos coletados.
-- Gestão de contas, licença e agendamentos no aplicativo.
-
-Para instalar ou atualizar, baixe **BlastZap-3.0.0-Instalador.exe**. Feche o BlastZap antes de executar o instalador.
+- Melhorias Gerais:
+- Combinar listas agora permite mesclar ou sincronizar uma lista destino com a lista atual, mostrando uma prévia de contatos mantidos, novos, removidos e duplicados antes da confirmação.
 <!-- blastzap-latest-changes:end -->

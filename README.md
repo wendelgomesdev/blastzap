@@ -85,14 +85,15 @@ O BlastZap não é afiliado, associado ou endossado pelo WhatsApp ou Meta. Whats
 ## Novidades da versao 3.0.0
 
 ### Novidades
+
+- ✨ Novidades
 - Nova interface: design moderno, acessível diretamente pelo navegador.
 - Modo escuro: mais conforto visual durante o uso.
 - Gravação de áudio: grave e escute suas mensagens antes de enviá-las.
 - Organização personalizada: utilize cores e pastas para organizar suas campanhas e listas.
 - Modelos prontos: configure metas e regras de resposta com mais facilidade.
 - Agenda renovada: acompanhe seus agendamentos com filtros, calendário e indicadores coloridos.
-  
-### Melhorias
+- 🛠️ Melhorias
 - Navegação mais simples e intuitiva.
 - Melhor experiência na criação e edição de mensagens.
 - Aprimoramentos na coleta e organização de contatos.

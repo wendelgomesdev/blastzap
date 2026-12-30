@@ -2,8 +2,8 @@
 
 
 <!-- blastzap-latest-download:start -->
-[![Baixar última versão](https://img.shields.io/github/v/release/wendelgomesdev/blastzap?label=LATEST&style=flat-square&color=20c000)](https://github.com/wendelgomesdev/blastzap/releases/download/3.0.0/BlastZap-3.0.0-Instalador.exe)
-- **Versão atual:** 3.0.0
+[![Baixar ultima versao](https://img.shields.io/github/v/release/wendelgomesdev/blastzap?label=LATEST&style=flat-square&color=20c000)](https://github.com/wendelgomesdev/blastzap/releases/download/3.0.0/BlastZap-3.0.0-Instalador.exe)
+- **Versao atual:** 3.0.0
 <!-- blastzap-latest-download:end -->
 - **Plataforma:** Windows
 - **Tipo:** automação desktop para WhatsApp Web
@@ -82,17 +82,18 @@ Ao relatar um problema, informe:
 O BlastZap não é afiliado, associado ou endossado pelo WhatsApp ou Meta. WhatsApp e WhatsApp Web são marcas de seus respectivos proprietários.
 
 <!-- blastzap-latest-changes:start -->
-## Novidades da versão 3.0.0
+## Novidades da versao 3.0.0
 
-#### ✨ Novidades
+### Novidades
+
+- ✨ Novidades
 - Nova interface: design moderno, acessível diretamente pelo navegador.
 - Modo escuro: mais conforto visual durante o uso.
 - Gravação de áudio: grave e escute suas mensagens antes de enviá-las.
 - Organização personalizada: utilize cores e pastas para organizar suas campanhas e listas.
 - Modelos prontos: configure metas e regras de resposta com mais facilidade.
 - Agenda renovada: acompanhe seus agendamentos com filtros, calendário e indicadores coloridos.
-  
-#### 🛠️ Melhorias
+- 🛠️ Melhorias
 - Navegação mais simples e intuitiva.
 - Melhor experiência na criação e edição de mensagens.
 - Aprimoramentos na coleta e organização de contatos.
